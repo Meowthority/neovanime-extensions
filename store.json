@@ -1,0 +1,243 @@
+{
+  "name": "Neovanime Official Extensions",
+  "badgeLabel": "Neovanime",
+  "signingKey": "8218c7be95037c98e0a707b1c92c4430af794e7a1e47557f56779d7dba4cb368",
+  "contact": {
+    "website": "https://neovanime-extensions.realverizon.workers.dev",
+    "discord": "https://discord.gg/fHRV4Nctr4"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Muse Indonesia",
+        "packageName": "com.sereneova.neovanime.extension.museindonesia",
+        "resources": {
+          "apkUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/apk/neovanime-muse-indonesia-v1.apk",
+          "iconUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/icon/com.sereneova.neovanime.extension.museindonesia.png"
+        },
+        "extensionLib": "17",
+        "versionCode": 1,
+        "versionName": "17.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "isTorrent": false,
+        "sources": [
+          {
+            "id": 7410424681499141217,
+            "name": "Muse Indonesia",
+            "language": "id",
+            "homeUrl": "https://www.youtube.com/channel/UCxxnxya_32jcKj4yN1_kD7A",
+            "mirrorUrls": [],
+            "message": "Metadata/deep-link only; playback opens on official YouTube."
+          }
+        ]
+      },
+      {
+        "name": "Muse ID Dub TV",
+        "packageName": "com.sereneova.neovanime.extension.museiddub",
+        "resources": {
+          "apkUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/apk/neovanime-muse-id-dub-v1.apk",
+          "iconUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/icon/com.sereneova.neovanime.extension.museiddub.png"
+        },
+        "extensionLib": "17",
+        "versionCode": 1,
+        "versionName": "17.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "isTorrent": false,
+        "sources": [
+          {
+            "id": 2661787046635453770,
+            "name": "Muse ID Dub TV",
+            "language": "id",
+            "homeUrl": "https://www.youtube.com/channel/UCp7MA1u3CgxnfRC8b20oiXw",
+            "mirrorUrls": [],
+            "message": "Metadata/deep-link only; playback opens on official YouTube."
+          }
+        ]
+      },
+      {
+        "name": "Muse ID Best Anime Collection",
+        "packageName": "com.sereneova.neovanime.extension.museidcollection",
+        "resources": {
+          "apkUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/apk/neovanime-muse-id-collection-v1.apk",
+          "iconUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/icon/com.sereneova.neovanime.extension.museidcollection.png"
+        },
+        "extensionLib": "17",
+        "versionCode": 1,
+        "versionName": "17.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "isTorrent": false,
+        "sources": [
+          {
+            "id": 4469782784031696319,
+            "name": "Muse ID Best Anime Collection",
+            "language": "id",
+            "homeUrl": "https://www.youtube.com/channel/UCjcAfwNEjkXA352e2uMt5Jg",
+            "mirrorUrls": [],
+            "message": "Metadata/deep-link only; playback opens on official YouTube."
+          }
+        ]
+      },
+      {
+        "name": "Muse ID Wonderland",
+        "packageName": "com.sereneova.neovanime.extension.museidwonderland",
+        "resources": {
+          "apkUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/apk/neovanime-muse-id-wonderland-v1.apk",
+          "iconUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/icon/com.sereneova.neovanime.extension.museidwonderland.png"
+        },
+        "extensionLib": "17",
+        "versionCode": 1,
+        "versionName": "17.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "isTorrent": false,
+        "sources": [
+          {
+            "id": 4207038993862847367,
+            "name": "Muse ID Wonderland",
+            "language": "id",
+            "homeUrl": "https://www.youtube.com/channel/UCj2wJYXvCOmdZ0UW_OO5GWw",
+            "mirrorUrls": [],
+            "message": "Metadata/deep-link only; playback opens on official YouTube."
+          }
+        ]
+      },
+      {
+        "name": "Ani-One Indonesia",
+        "packageName": "com.sereneova.neovanime.extension.anioneindonesia",
+        "resources": {
+          "apkUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/apk/neovanime-ani-one-indonesia-v1.apk",
+          "iconUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/icon/com.sereneova.neovanime.extension.anioneindonesia.png"
+        },
+        "extensionLib": "17",
+        "versionCode": 1,
+        "versionName": "17.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "isTorrent": false,
+        "sources": [
+          {
+            "id": 3167407703073415062,
+            "name": "Ani-One Indonesia",
+            "language": "id",
+            "homeUrl": "https://www.youtube.com/channel/UCUn0hEbVJc273anl_0ozDMQ",
+            "mirrorUrls": [],
+            "message": "Metadata/deep-link only; playback opens on official YouTube."
+          }
+        ]
+      },
+      {
+        "name": "Muse Asia",
+        "packageName": "com.sereneova.neovanime.extension.museasia",
+        "resources": {
+          "apkUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/apk/neovanime-muse-asia-v1.apk",
+          "iconUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/icon/com.sereneova.neovanime.extension.museasia.png"
+        },
+        "extensionLib": "17",
+        "versionCode": 1,
+        "versionName": "17.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "isTorrent": false,
+        "sources": [
+          {
+            "id": 7052203726598515760,
+            "name": "Muse Asia",
+            "language": "en",
+            "homeUrl": "https://www.youtube.com/channel/UCGbshtvS9t-8CW11W7TooQg",
+            "mirrorUrls": [],
+            "message": "Metadata/deep-link only; playback opens on official YouTube."
+          }
+        ]
+      },
+      {
+        "name": "Ani-One Asia",
+        "packageName": "com.sereneova.neovanime.extension.anioneasia",
+        "resources": {
+          "apkUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/apk/neovanime-ani-one-asia-v1.apk",
+          "iconUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/icon/com.sereneova.neovanime.extension.anioneasia.png"
+        },
+        "extensionLib": "17",
+        "versionCode": 1,
+        "versionName": "17.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "isTorrent": false,
+        "sources": [
+          {
+            "id": 7840719440905242057,
+            "name": "Ani-One Asia",
+            "language": "en",
+            "homeUrl": "https://www.youtube.com/channel/UC0wNSTMWIL3qaorLx0jie6A",
+            "mirrorUrls": [],
+            "message": "Metadata/deep-link only; playback opens on official YouTube."
+          }
+        ]
+      },
+      {
+        "name": "Internet Archive Classic Cartoons",
+        "packageName": "com.sereneova.neovanime.extension.archiveclassiccartoons",
+        "resources": {
+          "apkUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/apk/neovanime-archive-classic-cartoons-v1.apk",
+          "iconUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/icon/com.sereneova.neovanime.extension.archiveclassiccartoons.png"
+        },
+        "extensionLib": "17",
+        "versionCode": 1,
+        "versionName": "17.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "isTorrent": false,
+        "sources": [
+          {
+            "id": 6106472864823334304,
+            "name": "Internet Archive Classic Cartoons",
+            "language": "en",
+            "homeUrl": "https://archive.org",
+            "mirrorUrls": [],
+            "message": "Working legal/public-domain source."
+          }
+        ]
+      },
+      {
+        "name": "Internet Archive Public Domain Animation",
+        "packageName": "com.sereneova.neovanime.extension.archivepdanimation",
+        "resources": {
+          "apkUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/apk/neovanime-archive-pd-animation-v1.apk",
+          "iconUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/icon/com.sereneova.neovanime.extension.archivepdanimation.png"
+        },
+        "extensionLib": "17",
+        "versionCode": 1,
+        "versionName": "17.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "isTorrent": false,
+        "sources": [
+          {
+            "id": 4331202218510113295,
+            "name": "Internet Archive Public Domain Animation",
+            "language": "en",
+            "homeUrl": "https://archive.org",
+            "mirrorUrls": [],
+            "message": "Working legal/public-domain source."
+          }
+        ]
+      },
+      {
+        "name": "Wikimedia Commons Animation",
+        "packageName": "com.sereneova.neovanime.extension.wikimediaanimation",
+        "resources": {
+          "apkUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/apk/neovanime-wikimedia-animation-v1.apk",
+          "iconUrl": "https://neovanime-extensions.realverizon.workers.dev/anime/icon/com.sereneova.neovanime.extension.wikimediaanimation.png"
+        },
+        "extensionLib": "17",
+        "versionCode": 1,
+        "versionName": "17.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "isTorrent": false,
+        "sources": [
+          {
+            "id": 3447829939789703809,
+            "name": "Wikimedia Commons Animation",
+            "language": "en",
+            "homeUrl": "https://commons.wikimedia.org",
+            "mirrorUrls": [],
+            "message": "Working legal/public-domain source."
+          }
+        ]
+      }
+    ]
+  }
+}
