@@ -1,0 +1,155 @@
+[
+  {
+    "name": "Internet Archive Public Domain Comics",
+    "pkg": "com.sereneova.neovanime.extension.archivepdcomics",
+    "apk": "neovanime-archive-pd-comics-v1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "id": 7684483861166203383,
+        "lang": "en",
+        "name": "Internet Archive Public Domain Comics",
+        "baseUrl": "https://archive.org"
+      }
+    ]
+  },
+  {
+    "name": "Internet Archive Golden Age Comics",
+    "pkg": "com.sereneova.neovanime.extension.archivegoldenagecomics",
+    "apk": "neovanime-archive-golden-age-comics-v1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "id": 340155859295478320,
+        "lang": "en",
+        "name": "Internet Archive Golden Age Comics",
+        "baseUrl": "https://archive.org"
+      }
+    ]
+  },
+  {
+    "name": "Internet Archive Classic Illustrated Books",
+    "pkg": "com.sereneova.neovanime.extension.archiveclassicillustrated",
+    "apk": "neovanime-archive-classic-illustrated-v1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "id": 8475134385323846281,
+        "lang": "en",
+        "name": "Internet Archive Classic Illustrated Books",
+        "baseUrl": "https://archive.org"
+      }
+    ]
+  },
+  {
+    "name": "Wikimedia Commons Comics",
+    "pkg": "com.sereneova.neovanime.extension.wikimediacomics",
+    "apk": "neovanime-wikimedia-comics-v1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "id": 5160756446138428741,
+        "lang": "en",
+        "name": "Wikimedia Commons Comics",
+        "baseUrl": "https://commons.wikimedia.org"
+      }
+    ]
+  },
+  {
+    "name": "MANGA Plus Indonesia (Official Link)",
+    "pkg": "com.sereneova.neovanime.extension.mangaplusid",
+    "apk": "neovanime-manga-plus-id-v1.apk",
+    "lang": "id",
+    "code": 1,
+    "version": "1.5.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "id": 972947095110521388,
+        "lang": "id",
+        "name": "MANGA Plus Indonesia (Official Link)",
+        "baseUrl": "https://mangaplus.shueisha.co.jp"
+      }
+    ]
+  },
+  {
+    "name": "MANGA Plus English (Official Link)",
+    "pkg": "com.sereneova.neovanime.extension.mangaplusen",
+    "apk": "neovanime-manga-plus-en-v1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "id": 8847000862908944708,
+        "lang": "en",
+        "name": "MANGA Plus English (Official Link)",
+        "baseUrl": "https://mangaplus.shueisha.co.jp"
+      }
+    ]
+  },
+  {
+    "name": "WEBTOON Indonesia (Official Link)",
+    "pkg": "com.sereneova.neovanime.extension.webtoonid",
+    "apk": "neovanime-webtoon-id-v1.apk",
+    "lang": "id",
+    "code": 1,
+    "version": "1.5.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "id": 7140451996231589019,
+        "lang": "id",
+        "name": "WEBTOON Indonesia (Official Link)",
+        "baseUrl": "https://www.webtoons.com/id"
+      }
+    ]
+  },
+  {
+    "name": "WEBTOON English (Official Link)",
+    "pkg": "com.sereneova.neovanime.extension.webtoonen",
+    "apk": "neovanime-webtoon-en-v1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "id": 5985744840600957737,
+        "lang": "en",
+        "name": "WEBTOON English (Official Link)",
+        "baseUrl": "https://www.webtoons.com/en"
+      }
+    ]
+  },
+  {
+    "name": "Tapas English (Official Link)",
+    "pkg": "com.sereneova.neovanime.extension.tapasen",
+    "apk": "neovanime-tapas-en-v1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.5.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "id": 8468611017095657384,
+        "lang": "en",
+        "name": "Tapas English (Official Link)",
+        "baseUrl": "https://tapas.io"
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "worker": "neovanime-extensions",
+  "kvTitle": "neovanime-extensions-db",
+  "kvNamespaceId": "16a30dd9c61e4768bc7a4ce12d31da3a",
+  "baseUrl": "https://neovanime-extensions.realverizon.workers.dev"
+}

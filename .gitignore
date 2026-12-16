@@ -1,0 +1,5 @@
+.secrets.json
+neovanime-extensions.keystore
+build/
+*.idsig
+__pycache__/
